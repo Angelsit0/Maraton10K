@@ -1,4 +1,4 @@
-# Proyecto Maratón Lacava 10K 🏃‍♂️🏃‍♀️
+# Proyecto Maratón  10K 🏃‍♂️🏃‍♀️
 
 Este proyecto es una plataforma web integral diseñada para gestionar inscripciones, seguimiento en tiempo real y resultados del evento deportivo "#Caminata10K" en el estado Carabobo.
 
